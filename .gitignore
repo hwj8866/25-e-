@@ -1,0 +1,30 @@
+# Keil MDK build output
+Listings/
+Objects/
+
+# Keil user-specific files
+Project.uvguix.*
+Project.uvoptx
+
+# JLink debugger
+JLinkLog.txt
+JLinkSettings.ini
+
+# Event Recorder
+EventRecorderStub.scvd
+
+# Python cache
+__pycache__/
+
+# IDE / Editor
+.vscode/
+
+# Claude AI
+.claude/
+
+# Screenshots & docs (optional, uncomment if you want to track them)
+# ScreenShot_*.png
+# CHANGES_*.md
+
+# Debug config
+DebugConfig/
